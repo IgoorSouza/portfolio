@@ -1,9 +1,9 @@
 import * as developerService from "../services/developer-service";
 import * as skillService from "../services/skill-service";
 import * as projectService from "../services/project-service";
-import developerData from "../utils.ts/developer-data";
-import skillsData from "../utils.ts/skills-data";
-import projectsData from "../utils.ts/projects-data";
+import developerData from "../utils/developer-data";
+import skillsData from "../utils/skills-data";
+import projectsData from "../utils/projects-data";
 import ConflictException from "../exceptions/conflict-exception";
 
 export async function seed() {
